@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Hello, world
-date: 2026-12-17 12:00:00
+date: 2026-12-17 00:00:00 +0000
 description: Why I'm starting this blog.
 tags: meta
 categories: notes
