@@ -9,11 +9,11 @@ last_name: Fang
 contact_note: >
   The best way to reach me is by email or LinkedIn.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Yiru Fang - machine learning engineer working on computer vision and vision-language models.
+  Yiru Fang - machine learning engineer working on vision-language models and multimodal AI.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-keywords: machine learning, computer vision, vision-language models, blog
+keywords: machine learning, vision-language models, blog
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: 📷 # the emoji used as the favicon
 apple_touch_icon: # image name in /assets/img/ (or a rooted path / absolute URL) used for iOS home-screen bookmarks; needs a real 180x180 PNG, since Safari ignores the emoji favicon above. Left empty, iOS falls back to a screenshot of the page.
@@ -136,7 +136,7 @@ bing_site_verification: # out your bing-site-verification ID (Bing Webmaster)
 # -----------------------------------------------------------------------------
 
 blog_name: blog # blog_name will be displayed in your blog page
-blog_description: notes on computer vision, vision-language models and ML engineering
+blog_description: notes on vision-language models, multimodal AI and ML engineering
 permalink: /blog/:year/:title/
 lsi: false # produce an index for related posts
 

@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Machine Learning Engineer @ <a href='https://www.wyze.com'>Wyze</a> · Computer Vision · Vision-Language Models
+subtitle: Machine Learning Engineer @ <a href='https://www.wyze.com'>Wyze</a> · Vision-Language Models · Multimodal AI
 
 selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
