@@ -20,7 +20,7 @@ I build multimodal AI with foundation models, from data to production.
 
 **Toolbox**: Python · PyTorch · Hugging Face · OpenAI / Gemini APIs · Streamlit · SQL
 
-**GitHub activity** <small class="text-muted">(personal + work accounts, updated daily)</small>
+**GitHub activity**
 
 <div class="contrib-heatmap">
   <a href="https://github.com/yirufang2001">
